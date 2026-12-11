@@ -36,7 +36,7 @@ Try the calculator, then pick up resin, moulds and pigments at [srushtiresinart.
 
 ```bash
 cd wp-content/plugins
-git clone <this-repository-url> srushti-epoxy-resin-calculator
+git clone https://github.com/skothari22/epoxy-resin-calculator.git srushti-epoxy-resin-calculator
 ```
 
 Then activate **Epoxy Resin Calculator by Srushti Resin Art** under **Plugins**.
